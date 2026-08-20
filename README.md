@@ -1,11 +1,11 @@
 # Airbnb Clone — White-Label Short-Term Rental & Booking Platform by Miracuves
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxbnb.mimeld.com)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxdemo.mimeld.com)
 [![Website](https://img.shields.io/badge/Solution_Page-miracuves.com-0b0b10?style=for-the-badge)](https://miracuves.com/airbnb-clone/)
-[![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/airbnb-clone/#pricing)
-[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/facts/)
+[![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/airbnb-clone/#features)
+[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/airbnb-clone/#features)
 
-**MXBnb** is a production-ready, white-label Airbnb clone: a complete short-term rental platform with guest, host, and admin panels — delivered with **100% source code ownership** in **6 working days**.
+**MXDemo** is a production-ready, white-label Airbnb clone: a complete short-term rental platform with guest, host, and admin panels — delivered with **100% source code ownership** in **6 working days**.
 
 > 🏠 **See it running before you talk to anyone.** Live guest app, host dashboard, and admin console — demo credentials are printed on the [solution page](https://miracuves.com/airbnb-clone#demo). No sales call required.
 
@@ -16,7 +16,7 @@
 | Environment | URL | What you can test |
 |---|---|---|
 | 📱 Guest App | [mas.mimeld.com](https://mas.mimeld.com) | Search, book, pay, review, message host |
-| 🌐 Web Booking | [mxbnb.mimeld.com](https://mxbnb.mimeld.com) | Full booking experience in the browser |
+| 🌐 Web Booking | [mxdemo.mimeld.com](https://mxdemo.mimeld.com) | Full booking experience in the browser |
 | 🏡 Host Dashboard | [Solution page → Demo](https://miracuves.com/airbnb-clone#demo) | Listings, calendar, pricing, messaging, payouts |
 | 🛠️ Admin Console | [Solution page → Demo](https://miracuves.com/airbnb-clone#demo) | Hosts, listings, payments, disputes, analytics |
 
@@ -71,7 +71,7 @@ flowchart LR
 - ✅ 60 days post-launch support + 12 months of free updates
 - ✅ Documentation & handover
 
-**Pricing:** from **$3,399**, transparent on the [solution page](https://miracuves.com/airbnb-clone/#pricing) — no "contact us for quote" games.
+**Pricing:** from **$3,399**, transparent on the [solution page](https://miracuves.com/airbnb-clone/#features) — no "contact us for quote" games.
 
 ## 🆚 Why Not Build From Scratch?
 
@@ -80,10 +80,12 @@ Custom rental platforms run $80k–$400k and 6–12 months. A proven white-label
 ## 📚 Resources
 
 - 📖 [Airbnb Clone — Full Solution Page](https://miracuves.com/airbnb-clone) (features, pricing, demos, FAQ)
-- 💰 [How Much Does a Rental App Cost in 2026?](https://miracuves.com/airbnb-clone#pricing) pricing breakdown & what's included
-- 📝 [Best Airbnb Clone Script in 2026](https://miracuves.com/airbnb-clone/blog/) features, pricing & launch guide
-- 🧠 [Dynamic Pricing for Short-Term Rentals](https://miracuves.com/airbnb-clone/blog/) demand-based revenue management
-- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/airbnb-clone/facts/) every claim we make, verified
+- 💰 [How Much Does a Rental App Cost in 2026?](https://miracuves.com/airbnb-clone#features) pricing breakdown & what's included
+- 📝 [Best Airbnb Clone Script in 2026](https://miracuves.com/airbnb-clone#features) features, pricing & launch guide
+- 🧠 [Dynamic Pricing for Short-Term Rentals](https://miracuves.com/airbnb-clone#features) demand-based revenue management
+- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/airbnb-clone#faq) every claim we make, verified
+- 💻 [Airbnb Clone — Technical Stack](https://miracuves.com/airbnb-clone#techstack) languages, databases, infra, payments, hosting
+- 🔄 [Airbnb Clone — How It Works / User Flow](https://miracuves.com/airbnb-clone#flow) step-by-step product walkthrough
 
 ## 🏢 About Miracuves
 
@@ -95,7 +97,7 @@ Custom rental platforms run $80k–$400k and 6–12 months. A proven white-label
 
 ### ⚠️ Note on This Repository
 
-This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/airbnb-clone/#included). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
+This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/airbnb-clone/#features). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
 
 *Keywords: airbnb clone, airbnb clone script, rental marketplace, vacation rental, short-term rental, white label Airbnb, Flutter rental app, Node.js rental platform*
 
@@ -106,9 +108,9 @@ This repository is a product overview. The full source code is delivered to clie
 TEMPLATE VARIABLE KEY — auto-generated from Netflix-Clone pattern
 ══════════════════════════════════════════════════
 {APP_NAME}        Airbnb Clone
-{MX_NAME}         MXBnb
+{MX_NAME}         MXDemo
 {CATEGORY}        Short-Term Rental & Booking Platform
-{DEMO_WEB}        mxbnb.mimeld.com
+{DEMO_WEB}        mxdemo.mimeld.com
 {PRICE}           $3,399
 {SLUG}            airbnb-clone
 {SOLUTION_URL}    https://miracuves.com/airbnb-clone/
